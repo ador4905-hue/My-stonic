@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">My Stonic</string>
+    <string name="nav_companion">StonicAI</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="login_subtitle_bn">লগইন করে কাছের মানুষের মতো সরাসরি কথা বলুন</string>
+    <string name="login_name_label">Your Name / আপনার নাম</string>
+    <string name="login_phone_label">Phone Number / ফোন নাম্বার</string>
+    <string name="login_button_bn">লগইন করুন ও কথা বলুন</string>
+    <string name="login_button_en">Login &amp; Connect</string>
+
+    <string name="call_start_bn">ফোন দিন • সরাসরি কথা বলুন</string>
+    <string name="call_start_en">Call StonicAI • Talk Directly</string>
+    <string name="call_end_bn">কল কাটুন</string>
+    <string name="call_end_en">End Call</string>
+
+    <string name="stonic_notice_body">Offline local mode active: Live cloud AI replies, real-time cloud voice streaming, and cross-device cloud backup/sync are unavailable. Local conversations, voice tones, and device routine alarms work normally.</string>
+    <string name="stonic_notice_compact">StonicAI • অফলাইন মোড: ক্লাউড এআই ও ক্লাউড সিঙ্ক বন্ধ আছে (লোকালাইজড কথাবার্তা ও অ্যালার্ম চালু)</string>
+
+    <string name="character_cd">My Stonic luminous cyan AI companion</string>
+    <string name="status_idle">StonicAI • Ready whenever you call</string>
+    <string name="status_listening">Listening attentively…</string>
+    <string name="status_thinking">Thinking…</string>
+    <string name="status_speaking">Speaking softly…</string>
+
+    <string name="chat_input_hint_en">Talk or write anything—notes, study, feelings…</string>
+    <string name="chat_input_hint_bn">মনের কথা, পড়াশোনা বা রুটিন লিখুন…</string>
+    <string name="send_message_cd">Send message</string>
+    <string name="toggle_theme_cd">Toggle dark or light theme</string>
+    <string name="toggle_tts_cd">Toggle voice read aloud</string>
+    <string name="open_settings_cd">Open voice &amp; tone settings</string>
+    <string name="clear_chat">Clear conversation</string>
+
+    <string name="voice_listening_now">শুনছি… বাংলা বা ইংরেজিতে বলুন</string>
+</resources>

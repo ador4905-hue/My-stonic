@@ -1,0 +1,6 @@
+{
+  "name": "My Stonic",
+  "description": "An intelligent, empathetic bilingual (Bengali & English) AI companion with subtle character motion, hands-free voice conversation, and screen-off daily notes and routine reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
